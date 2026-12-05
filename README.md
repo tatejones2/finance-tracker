@@ -18,6 +18,12 @@ A personal finance manager built with JavaFX to track expenses, manage categorie
 - Reset filters to display all transactions
 - Export all transactions to a text file
 
+
+## Project Goals
+
+- Improve the functionality and usability of the Finance Tracker application.
+- Make transaction history easier to navigate through searching and filtering.
+
 ## Requirements
 
 - Java 21 or higher
