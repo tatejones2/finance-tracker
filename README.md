@@ -12,6 +12,12 @@ A personal finance manager built with JavaFX to track expenses, manage categorie
 - Spending alerts when you exceed your goals
 - Input validation and error handling
 
+- Search transactions by notes or category
+- Filter transaction history by category
+- Combine search and category filters
+- Reset filters to display all transactions
+- Export all transactions to a text file
+
 ## Requirements
 
 - Java 21 or higher
